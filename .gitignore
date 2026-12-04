@@ -1,0 +1,13 @@
+.env
+certs/ca/
+certs/server/
+certs/public/
+data/*
+logs/**/*
+captures/*
+evidencias/*
+!**/.gitkeep
+__pycache__/
+.pytest_cache/
+*:Zone.Identifier
+*.sw[op]
